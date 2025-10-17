@@ -1,0 +1,204 @@
+<t name="Homepage" t-name="website.homepage">
+    <t t-call="website.layout">
+        <t t-set="pageName" t-value="'homepage'"/>
+        <div id="wrap" class="oe_structure oe_empty">
+            <section class="home spacing_bottom o_colored_level" style="background-image: none;">
+                <div class="container">
+                    <div class="home_banner d-flex align-items-center justify-content-center flex-column">
+                        <h1 class="heading_title">Elevate your Business to new Heights</h1>
+                        <p class="text banner_text">A leading IT firm offering comprehensive ERP solutions with Odoo implementation, as well as eCommerce and service website solutions.</p>
+                        <a href="javascript:void(0)" title="Learn More" class="cta_btn cta_btn-fill_white mt-4">Learn More
+                            <span class="cta_btn-arrow"/>
+                        </a>
+                    </div>
+                </div>
+            </section>
+            
+            <section class="about spacing_bottom o_colored_level">
+                <div class="container">
+                    <div class="about_wrapper row d-flex align-items-center justify-content-between flex-md-row flex-column">
+                        <div class="col-md-6 col-12 left_section me-md-auto text-md-start text-center mb-md-0 mb-3">
+                            <h2 class="sub_heading_title">Elevate Your Business with Expert IT Solutions</h2>
+                            <p class="text">An industry-leading IT solutions and service provider, with a strong team of highly skilled professionals and a collaborative, growth-focused mindset. We are committed to elevating your business to its fullest potential, delivering cutting-edge technology solutions that align perfectly with your vision and goals.</p>
+                        </div>
+                        <div class="col-md-6 col-12 right_section text-md-end text-center o_colored_level">
+                            <img src="/web/image/232-366dd502/layered-image-aboutus.webp" alt="" class="image_box d-md-block ms-md-auto img img-fluid o_we_custom_image" data-mimetype="image/webp" data-original-id="230" data-original-src="/web/image/230-0958f254/layered-image-aboutus.png" data-mimetype-before-conversion="image/png" data-resize-width="499" loading="lazy"/>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <section class="future spacing_bottom o_colored_level">
+                <div class="container">
+                    <h2 class="sub_heading_title text-center">We Shape the Digital Future</h2>
+                    <div class="row card_layout">
+                        <div class="box col-xl-3 col-lg-4 col-sm-6 col-12 o_colored_level">
+                            <div class="inner_box d-flex justify-content-between flex-column">
+                                <div class="digital_image_box d-flex align-items-center justify-content-center">
+                                    <img src="/web/image/235-f74efecf/odoo-implementation.svg" alt="" class="img img-fluid o_we_custom_image" data-mimetype="image/svg+xml" data-original-id="235" data-original-src="/web/image/235-f74efecf/odoo-implementation.svg" data-mimetype-before-conversion="image/svg+xml" loading="lazy"/>
+                                </div>
+                                <h3 class="child_heading">Odoo Implementation</h3>
+                                <p class="text">We offer seamless Odoo implementation tailored to your specific needs. Our experienced team manages the entire process, from initial setup to full customization, ensuring a smooth integration. We focus on streamlining your operations and providing a solution that boosts efficiency and supports your business goals.</p>
+                                <a href="javascript:void(0)" title="Learn More" class="more_link">Learn More <span class="ms-1"><i class="fa fa-angle-right" aria-hidden="true"/> <i class="fa fa-angle-right" aria-hidden="true"/></span></a>
+                            </div>
+                        </div>
+                        <div class="box col-xl-3 col-lg-4 col-sm-6 col-12 o_colored_level">
+                            <div class="inner_box d-flex justify-content-between flex-column">
+                                <div class="digital_image_box d-flex align-items-center justify-content-center">
+                                    <img src="/web/image/234-0e51bf39/erp-solution.svg" alt="" class="img img-fluid o_we_custom_image" data-mimetype="image/svg+xml" data-original-id="234" data-original-src="/web/image/234-0e51bf39/erp-solution.svg" data-mimetype-before-conversion="image/svg+xml" loading="lazy"/>
+                                </div>
+                                <h3 class="child_heading">ERP Solution</h3>
+                                <p class="text">Our ERP solutions seamlessly integrate core business functions, enhancing efficiency and accuracy. Key features include real-time data insights, streamlined finance and HR management, automated supply chain processes, and customizable modules to fit your unique needs.</p>
+                                <a href="javascript:void(0)" title="Learn More" class="more_link">Learn More <span class="ms-1"><i class="fa fa-angle-right" aria-hidden="true"/> <i class="fa fa-angle-right" aria-hidden="true"/></span></a>
+                            </div>
+                        </div>
+                        <div class="box col-xl-3 col-lg-4 col-sm-6 col-12 o_colored_level">
+                            <div class="inner_box d-flex justify-content-between flex-column">
+                                <div class="digital_image_box d-flex align-items-center justify-content-center">
+                                    <img src="/web/image/236-3936703b/ui-ux-design.svg" alt="" class="img img-fluid o_we_custom_image" data-mimetype="image/svg+xml" data-original-id="236" data-original-src="/web/image/236-3936703b/ui-ux-design.svg" data-mimetype-before-conversion="image/svg+xml" loading="lazy"/>
+                                </div>
+                                <h3 class="child_heading">UI-UX Design</h3>
+                                <p class="text">Our UI-UX design services focus on creating intuitive and engaging user interfaces. Key features include user-centric design, seamless navigation, responsive layouts, and visual appeal tailored to enhance user satisfaction and drive engagement.</p>
+                                <a href="javascript:void(0)" title="Learn More" class="more_link">Learn More <span class="ms-1"><i class="fa fa-angle-right" aria-hidden="true"/> <i class="fa fa-angle-right" aria-hidden="true"/></span></a>
+                            </div>
+                        </div>
+                        
+                        <div class="box col-xl-3 col-lg-4 col-sm-6 col-12 o_colored_level">
+                            <div class="inner_box d-flex justify-content-between flex-column">
+                                <div class="digital_image_box d-flex align-items-center justify-content-center">
+                                    <img src="/web/image/237-daf89f4f/ecomm-service-web-development.svg" alt="" class="img img-fluid o_we_custom_image" data-mimetype="image/svg+xml" data-original-id="237" data-original-src="/web/image/237-daf89f4f/ecomm-service-web-development.svg" data-mimetype-before-conversion="image/svg+xml" loading="lazy"/>
+                                </div>
+                                <h3 class="child_heading">E-commerce &amp;amp; Service Website Development</h3>
+                                <p class="text">We specialize in creating bespoke e-commerce and service websites designed to enhance user experience. Our solutions feature intuitive navigation, responsive design, and highly customizable elements to elevate online engagement and streamline your digital operations, ensuring a seamless and effective online presence.</p>
+                                <a href="javascript:void(0)" title="Learn More" class="more_link">Learn More <span class="ms-1"><i class="fa fa-angle-right" aria-hidden="true"/> <i class="fa fa-angle-right" aria-hidden="true"/></span></a>
+                            </div>
+                        </div>
+                        <div class="box col-xl-3 col-lg-4 col-sm-6 col-12 o_colored_level">
+                            <div class="inner_box d-flex justify-content-between flex-column">
+                                <div class="digital_image_box d-flex align-items-center justify-content-center">
+                                    <img src="/web/image/238-020101d5/visual-3d-design.svg" alt="" class="img img-fluid o_we_custom_image" data-mimetype="image/svg+xml" data-original-id="238" data-original-src="/web/image/238-020101d5/visual-3d-design.svg" data-mimetype-before-conversion="image/svg+xml" loading="lazy"/>
+                                </div>
+                                <h3 class="child_heading">Visual &amp;amp; 3D Design</h3>
+                                <p class="text">Our visual design services elevate your brand with eye-catching graphics, engaging layouts, and consistent branding. We create designs that not only look great but are also user-friendly, enhancing user experience and reinforcing your brand's presence across both digital and print platforms.</p>
+                                <a href="javascript:void(0)" title="Learn More" class="more_link">Learn More <span class="ms-1"><i class="fa fa-angle-right" aria-hidden="true"/> <i class="fa fa-angle-right" aria-hidden="true"/></span></a>
+                            </div>
+                        </div>
+                        <div class="box col-xl-3 col-lg-4 col-sm-6 col-12 o_colored_level">
+                            <div class="inner_box d-flex justify-content-between flex-column">
+                                <div class="digital_image_box d-flex align-items-center justify-content-center">
+                                    <img src="/web/image/239-33517e26/odoo-migration.svg" alt="" class="img img-fluid o_we_custom_image" data-mimetype="image/svg+xml" data-original-id="239" data-original-src="/web/image/239-33517e26/odoo-migration.svg" data-mimetype-before-conversion="image/svg+xml" loading="lazy"/>
+                                </div>
+                                <h3 class="child_heading">Odoo Migration</h3>
+                                <p class="text">Odoo, as management software, frequently releases updates and new versions. Users need to update to the latest versions available, a process known as migration in Odoo. This migration integrates new features and advancements in the Odoo platform.</p>
+                                <a href="javascript:void(0)" title="Learn More" class="more_link">Learn More <span class="ms-1"><i class="fa fa-angle-right" aria-hidden="true"/> <i class="fa fa-angle-right" aria-hidden="true"/></span></a>
+                            </div>
+                        </div>
+                        <div class="box col-xl-3 col-lg-4 col-sm-6 col-12 o_colored_level">
+                            <div class="inner_box d-flex justify-content-between flex-column">
+                                <div class="digital_image_box d-flex align-items-center justify-content-center">
+                                    <img src="/web/image/240-6aca3ba5/odoo-customization-service.svg" alt="" class="img img-fluid o_we_custom_image" data-mimetype="image/svg+xml" data-original-id="240" data-original-src="/web/image/240-6aca3ba5/odoo-customization-service.svg" data-mimetype-before-conversion="image/svg+xml" loading="lazy"/>
+                                </div>
+                                <h3 class="child_heading">Odoo Customization Services</h3>
+                                <p class="text">We expertly tailor Odoo ERP to meet your unique business requirements by developing custom modules, workflows, and integrations. Our services enhance functionality and streamline operations, ensuring a seamless fit with your existing processes and optimizing overall efficiency.</p>
+                                <a href="javascript:void(0)" title="Learn More" class="more_link">Learn More <span class="ms-1"><i class="fa fa-angle-right" aria-hidden="true"/> <i class="fa fa-angle-right" aria-hidden="true"/></span></a>
+                            </div>
+                        </div>
+                        <div class="box col-xl-3 col-lg-4 col-sm-6 col-12 o_colored_level">
+                            <div class="inner_box d-flex justify-content-between flex-column">
+                                <div class="digital_image_box d-flex align-items-center justify-content-center">
+                                    <img src="/web/image/241-cd393db5/branding.svg" alt="" class="img img-fluid o_we_custom_image" data-mimetype="image/svg+xml" data-original-id="241" data-original-src="/web/image/241-cd393db5/branding.svg" data-mimetype-before-conversion="image/svg+xml" loading="lazy"/>
+                                </div>
+                                <h3 class="child_heading">Branding</h3>
+                                <p class="text">We create captivating brands and user experiences that resonate with your audience. We help your business stand out from the competition by crafting a unique brand identity that reflects your values and goals. Our expert designers and developers work together to create intuitive and visually appealing user interfaces that drive engagement and conversions.</p>
+                                <a href="javascript:void(0)" title="Learn More" class="more_link">Learn More <span class="ms-1"><i class="fa fa-angle-right" aria-hidden="true"/> <i class="fa fa-angle-right" aria-hidden="true"/></span></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <div class="features padding_section">
+                <div class="container">
+                    <h2 class="sub_heading text-center">Top Tech Features</h2>
+                    <div class="features_layout row">
+                        <div class="boxes mb-4">
+                            <div class="inner_box d-flex justify-content-start flex-column text-center">
+                                <div class="feature_image_box d-flex align-items-center justify-content-center mx-auto">
+                                    <img src="/web/image/253-1f4be552/dedicated-team.svg" alt="" class="img img-fluid o_we_custom_image" data-mimetype="image/svg+xml" data-original-id="253" data-original-src="/web/image/253-1f4be552/dedicated-team.svg" data-mimetype-before-conversion="image/svg+xml"/>
+                                </div>
+                                <h3 class="child_heading">Dedicated Team</h3>
+                                <p class="text mb-0">Our team delivers expert, customized solutions.</p>
+                            </div>
+                        </div>
+                        <div class="boxes mb-4">
+                            <div class="inner_box d-flex justify-content-start flex-column text-center">
+                                <div class="feature_image_box d-flex align-items-center justify-content-center mx-auto">
+                                    <img src="/web/image/254-6c7c792a/on-time-delivery.svg" alt="" class="img img-fluid o_we_custom_image" data-mimetype="image/svg+xml" data-original-id="254" data-original-src="/web/image/254-6c7c792a/on-time-delivery.svg" data-mimetype-before-conversion="image/svg+xml"/>
+                                </div>
+                                <h3 class="child_heading">On Time Delivery</h3>
+                                <p class="text mb-0">We deliver projects on time and with quality.</p>
+                            </div>
+                        </div>
+                        <div class="boxes mb-4">
+                            <div class="inner_box d-flex justify-content-start flex-column text-center">
+                                <div class="feature_image_box d-flex align-items-center justify-content-center mx-auto">
+                                    <img src="/web/image/255-28a5723b/after-sales-support.svg" alt="" class="img img-fluid o_we_custom_image" data-mimetype="image/svg+xml" data-original-id="255" data-original-src="/web/image/255-28a5723b/after-sales-support.svg" data-mimetype-before-conversion="image/svg+xml"/>
+                                </div>
+                                <h3 class="child_heading">After Sales Support</h3>
+                                <p class="text mb-0">We offer ongoing support to keep your solutions effective.</p>
+                            </div>
+                        </div>
+                        <div class="boxes mb-4">
+                            <div class="inner_box d-flex justify-content-start flex-column text-center">
+                                <div class="feature_image_box d-flex align-items-center justify-content-center mx-auto">
+                                    <img src="/web/image/256-05d99208/excellent-quality.svg" alt="" class="img img-fluid o_we_custom_image" data-mimetype="image/svg+xml" data-original-id="256" data-original-src="/web/image/256-05d99208/excellent-quality.svg" data-mimetype-before-conversion="image/svg+xml"/>
+                                </div>
+                                <h3 class="child_heading">Excellent Quality</h3>
+                                <p class="text mb-0">We ensure top-quality results through precise execution.</p>
+                            </div>
+                        </div>
+                        <div class="boxes mb-4">
+                            <div class="inner_box d-flex justify-content-start flex-column text-center">
+                                <div class="feature_image_box d-flex align-items-center justify-content-center mx-auto">
+                                    <img src="/web/image/257-d143bb0b/reliability.svg" alt="" class="img img-fluid o_we_custom_image" data-mimetype="image/svg+xml" data-original-id="257" data-original-src="/web/image/257-d143bb0b/reliability.svg" data-mimetype-before-conversion="image/svg+xml"/>
+                                </div>
+                                <h3 class="child_heading">Reliability</h3>
+                                <p class="text mb-0">We deliver reliable and consistent performance.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            
+             <div class="contact padding_section spacing_bottom">
+                <div class="container">
+                    <div class="contact_banner d-flex align-items-center justify-content-center flex-wrap">
+                        <div class="banner_title flex-grow-1 pe-3 mb-4 text-md-start text-center">
+                            <h2 class="sub-heading">Empower Your Success with Us</h2>
+                            <p class="text mb-0">Reach Out Today and Let’s Achieve Greatness Together!</p>
+                        </div>
+                        <a href="javascript:void(0)" title="Contact Us" class="cta_btn cta_btn-fill_black mb-4 text-md-end text-center">Contact Us 
+                            <span class="cta_btn-arrow"/>
+                        </a>
+                    </div>
+                </div>
+             </div>
+         <div class="logos spacing_bottom">
+            <div class="container">
+                <div class="logos_slider">
+                    <img src="/assets/images/spotify.svg" alt="Spotify" title="Spotify" width="" height="" loading="lazy"/>
+                    <img src="/assets/images/google.svg" alt="Google" title="Google" width="" height="" loading="lazy"/>
+                    <img src="/assets/images/zoom.svg" alt="Zoom" title="Zoom" width="" height="" loading="lazy"/>
+                    <img src="/assets/images/uber.svg" alt="Uber" title="Uber" width="" height="" loading="lazy"/>
+                    <img src="/web/image/259-98c56dab/google.svg" alt="" class="img img-fluid o_we_custom_image" data-mimetype="image/svg+xml" data-original-id="259" data-original-src="/web/image/259-98c56dab/google.svg" data-mimetype-before-conversion="image/svg+xml"/>
+
+                    <img src="/web/image/260-769fd613/youtube.svg" alt="" class="img img-fluid o_we_custom_image" data-mimetype="image/svg+xml" data-original-id="260" data-original-src="/web/image/260-769fd613/youtube.svg" data-mimetype-before-conversion="image/svg+xml"/>
+                    <img src="/web/image/261-eaa95e5b/zoom.svg" alt="" class="img img-fluid o_we_custom_image" data-mimetype="image/svg+xml" data-original-id="261" data-original-src="/web/image/261-eaa95e5b/zoom.svg" data-mimetype-before-conversion="image/svg+xml"/>
+                </div>
+            </div>
+         </div>
+        
+        </div>
+    </t>
+</t>

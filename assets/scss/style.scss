@@ -1,0 +1,1704 @@
+// variables
+$tv_black: #000;
+$tv_white: #fff;
+$tv_grey: #475467;
+$tv_light_bg: #FAFAFA;
+$tv_grey_bg: #F6F7FA;
+
+//fonts
+$primary-font: 'Inter Tight', sans-serif;
+
+// common mixins
+/* Transtion Mixin */
+@mixin transition($property, $duration) {
+    -webkit-transition: $property $duration;
+    -o-transition: $property $duration;
+    transition: $property $duration;
+  }
+
+// responsive break point
+@mixin mobile {
+    @media (min-width: 0) and (max-width: 767px){
+      @content;
+    }
+}
+@mixin min576 {
+    @media (min-width: 576px) {
+      @content;
+    }
+}
+@mixin min768 {
+    @media (min-width: 768px) {
+      @content;
+    }
+}
+@mixin min992 {
+    @media (min-width: 992px) {
+      @content;
+    }
+}
+@mixin min1200 {
+    @media (min-width: 1200px) {
+      @content;
+    }
+}
+@mixin min1400 {
+    @media (min-width: 1400px) {
+      @content;
+    }
+}
+
+// common css
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: $primary-font;
+}
+
+body,input, textarea, button, select, a {-webkit-tap-highlight-color: transparent;} 
+
+body {
+    font-family: $primary-font;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 26px;
+    font-style: normal;
+    font-display: swap;
+    color: $tv_black;
+    height: auto;
+}
+body.overflow{
+    overflow: hidden;
+}
+.m0 {
+    margin: 0;
+}
+.p0 {
+    padding: 0;
+}
+.mp0 {
+    margin: 0;
+    padding: 0;
+}
+a {
+    text-decoration: none;
+    display: inline-block;
+    outline: none;
+    cursor: pointer;
+    @include transition(all .3s, ease-in);
+    color: $tv_black;
+    &:hover, &:focus, &:active{
+        outline: none;
+        text-decoration: none;
+        color: $tv_grey;
+    }
+    &:visited{
+        color: $tv_black;
+        &:hover{
+            color: $tv_grey;
+        }
+    }
+}
+button{
+    outline: none;
+    border: none;
+    &:hover, &:focus{
+        outline: none;
+        border: none;
+    }
+}
+ul{
+    padding: 0;
+    margin: 0;
+}
+ul, .list-none {
+  list-style-type: none;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+.container{
+    padding: 0 20px;
+    max-width: 1640px;
+    margin: 0 auto;
+}
+h1, h2, h3, h4, h5, h6, .heading_title, .banner_heading_title, .sub_heading_title, .child_heading, .child_sub_heading, .child_sub_text{
+    margin-bottom: 25px;
+    font-family: $primary-font;
+}
+
+h1, .heading_title{
+    font-size: 40px;
+    line-height: 46px;
+    font-weight: 700;
+    color: $tv_black;
+    @include min768{
+        font-size: 50px;
+        line-height: 56px;
+    }
+    @include min992{
+        font-size: 60px;
+        line-height: 66px;
+    }
+    @include min1200{
+        font-size: 70px;
+        line-height: 76px;
+    }
+    @include min1400{
+        font-size: 80px;
+        line-height: 86px;
+    }
+}
+
+h2, .sub_heading_title{
+    font-size: 25px;
+    line-height: 31px;
+    font-weight: 600;
+    color: $tv_black;
+    @include min768{
+        font-size: 30px;
+        line-height: 36px;
+    }
+    @include min992{
+        font-size: 36px;
+        line-height: 42px;
+    }
+    @include min1400{
+        font-size: 44px;
+        line-height: 50px;
+    }
+}
+
+h3, .child_heading{
+    font-size: 20px;
+    line-height: 26px;
+    font-weight: 600;
+    color: $tv_black;
+    @include min768{
+        font-size: 21px;
+        line-height: 27px;
+    }
+    @include min992{
+        font-size: 22px;
+        line-height: 28px;
+    }
+    @include min1400{
+        font-size: 24px;
+        line-height: 30px;
+    }
+}
+
+h4, .child_sub_heading{
+    font-size: 18px;
+    line-height: 26px;
+    @include min768{
+        font-size: 20px;
+        line-height: 26px;
+    }
+    @include min992{
+        font-size: 22px;
+        line-height: 28px;
+    }
+}
+
+.banner_heading_title{
+    font-size: 32px;
+    line-height: 42px;
+    font-weight: 700;
+    color: $tv_white;
+    @include min768{
+        font-size: 40px;
+        line-height: 50px;
+    }
+    @include min992{
+        font-size: 45px;
+        line-height: 55px;
+    }
+    @include min1400{
+        font-size: 50px;
+        line-height: 60px;
+    }
+}
+
+p, .text{
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 400;
+    font-family: $primary-font;
+    color: $tv_grey;
+    margin-bottom: 15px;
+    @include min1200{
+        font-size: 18px;
+        line-height: 26px;
+    }
+}
+.banner_text{
+    color: $tv_white;
+}
+
+.cta_btn{
+    display: inline-flex;
+    height: 48px;
+    padding: 14px 26px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 6px;
+    color: $tv_black;
+    font-family: $primary-font;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 21px;
+    @include transition(all .3s, ease-in);
+    &-navbar_white{
+        color: $tv_white;
+        border: 1px solid $tv_grey_bg;
+        background-color: transparent;
+        &:hover{
+            color: $tv_black;
+            background: linear-gradient(0deg, rgba(255, 255, 255, 0.70) 0%, #FFF 100%);
+            box-shadow: 0px 15px 30px 0px rgba(255, 255, 255, 0.15);
+        }
+    }
+    &-navbar_black{
+        color: $tv_black;
+        border: 1px solid $tv_black;
+        &:hover{
+            color: $tv_white;
+            background: var(--Gradient, linear-gradient(0deg, #393939 0%, #000 100%));
+            box-shadow: 0px 15px 30px 0px rgba(0, 0, 0, 0.15);
+        }
+    }
+    &-arrow{
+        background-position: right center;
+        background-repeat: no-repeat;
+        background-size: 16px 16px;
+        width: 16px;
+        height: 16px;
+        margin-left: 6px;
+        @include transition(all .3s, ease-in);
+    }
+    &-fill_white{
+        background: linear-gradient(0deg, rgba(255, 255, 255, 0.70) 0%, #FFF 100%);
+        box-shadow: 0px 15px 30px 0px rgba(255, 255, 255, 0.15);
+        border: 1px solid transparent;
+        .cta_btn-arrow{
+            background-image: url(assets/images/chevron-side-grey.svg);
+        }
+        &:hover{
+            background: transparent;
+            border: 1px solid $tv_light_bg;
+            color: $tv_white;
+            .cta_btn-arrow{
+                background-image: url(assets/images/chevron-side-white.svg);
+            }
+        }
+    }
+    &-fill_black{
+        color: $tv_white;
+        background: var(--Gradient, linear-gradient(0deg, #393939 0%, #000 100%));
+        box-shadow: 0px 15px 30px 0px rgba(0, 0, 0, 0.15);
+        border: 1px solid transparent;
+        .cta_btn-arrow{
+            background-image: url(assets/images/chevron-side-white.svg);
+        }
+        &:hover{
+            color: $tv_black;
+            border: 1px solid $tv_black;
+            background: linear-gradient(0deg, rgba(255, 255, 255, 0.7) 0%, #FFF 100%);
+            box-shadow: 0px 15px 30px 0px rgba(255, 255, 255, 0.15);
+            .cta_btn-arrow{
+                background-image: url(assets/images/chevron-side-grey.svg);
+            }
+        }
+    }
+}
+
+input{
+    display: flex;
+    width: auto;
+    height: 48px;
+    padding: 14px 20px 14px 20px;
+    border-radius: 6px;
+    background: rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(2px);
+    color: $tv_black;
+    font-family: $primary-font;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 21px;
+    border: 0;
+    &::placeholder, &::-moz-placeholder,  &:-ms-input-placeholder, &::-webkit-input-placeholder{
+        color: rgba(255, 255, 255, 0.70);
+    }
+    &:focus, &:focus-visible, &:focus-within{
+        outline: 0;
+        border: 0;
+    }
+}
+
+.spacing_bottom{
+    margin-bottom: 40px;
+    @include min768{
+        margin-bottom: 50px;
+    }
+    @include min992{
+        margin-bottom: 60px;
+    }
+    @include min1200{
+        margin-bottom: 80px;
+    }
+}
+.padding_section{
+    padding: 40px 0px;
+    @include min768{
+        padding: 50px 0px;
+    }
+    @include min992{
+        padding: 60px 0px;
+    }
+    @include min1200{
+        padding: 80px 0px;
+    }
+}
+
+// navbar styling
+.header{
+    position: absolute;
+    width: 100%;
+    z-index: 9;
+    &.menu-open{
+        @include mobile{
+            .nav_list {
+                background-color: $tv_white;
+                position: fixed;
+                width: 100%;
+                height: 100%;
+                top: 0;
+                right: 0;
+                flex-direction: column;
+                max-width: 100%;
+                transform: translateX(0);
+                transition: max-width 0.3s ease-in;
+                opacity: 1;
+                visibility: visible;
+                .nav_item{
+                    padding: 20px 0;
+                    opacity: 1;
+                    visibility: visible;
+                    display: block;
+                    .nav_link{
+                        color: $tv_black;
+                    }
+                }
+            }
+            .header_logo{
+                // transition: all .3s 3s ease-in;
+                z-index: 2;
+                .logo_white{
+                    img{
+                        transition: all .3s .3s ease-in;
+                        filter: invert(1);
+                    }
+                }
+            }
+        }
+    }
+}
+.navbar{
+    padding: 20px 0;
+    @include min768{
+        padding: 30px 0;
+    }
+    .header_logo{
+        img{
+            width: 130px;
+            @include min768{
+                width: auto;
+                height: 48px;
+            }
+            @include min992{
+                height: 54px;
+            }
+        }
+    }
+    .nav_list{
+        height: 0;
+        width: 0;
+        max-width: 0; 
+        opacity: 0;
+        visibility: hidden;
+        transition: max-width 0.3s ease-in, opacity 0.3s ease-in;
+        @include min768{
+            width: 100%;
+            height: auto;
+            opacity: 1;
+            visibility: visible;
+            max-width: max-content;
+        }
+        .nav_item{
+            padding: 0;
+            opacity: 0;
+            visibility: hidden;
+            display: none;
+            @include min768{
+                padding: 0 10px;
+                opacity: 1;
+                visibility: visible;
+                display: block;
+            }
+            @include min992{
+                padding: 0 20px;
+            }
+            .nav_link{
+                color: $tv_white;
+                position: relative;
+                font-size: 17px;
+                line-height: 20px;
+                font-weight: 500;
+                &::before{
+                    content: '';
+                    position: absolute;
+                    left: 0;
+                    bottom: -5px;
+                    height: 1px;
+                    width: 100%;
+                    background-color: $tv_white;
+                    transform: scaleX(0);
+                    transform-origin: top;
+                    transition: transform 0.3s ease;
+                }
+                &:hover{
+                    &::before{
+                        transform: scaleX(1);
+                        transform-origin: bottom;
+                    }
+                }
+            }
+            &.navbar_btn_black{
+                display: block;
+                @include min768{
+                    display: none;
+                }
+            }
+        }
+    }
+   
+}
+
+// hamburger styling
+/* Hamburger menu animation */
+.hamburger {
+    width: 30px;
+    height: 24px;
+    position: relative;
+    cursor: pointer;
+    display: inline-block;
+    z-index: 1000;
+    &.active{
+        span{
+            background-color: $tv_black;
+        }
+    }
+}
+
+.hamburger span {
+    display: block;
+    position: absolute;
+    height: 3px;
+    width: 100%;
+    background-color: $tv_white;
+    border-radius: 5px;
+    opacity: 1;
+    left: 0;
+    transition: all 0.3s ease-in-out;
+}
+
+.hamburger span:nth-child(1) {
+    top: 0px;
+}
+
+.hamburger span:nth-child(2) {
+    top: 10px;
+}
+
+.hamburger span:nth-child(3) {
+    top: 20px;
+}
+
+.hamburger.active span:nth-child(1) {
+    transform: rotate(45deg);
+    top: 12px;
+}
+
+.hamburger.active span:nth-child(2) {
+    opacity: 0;
+}
+
+.hamburger.active span:nth-child(3) {
+    transform: rotate(-45deg);
+    top: 12px;
+}
+
+// header for remaining page
+.page_header{
+    .header{
+        position: relative;
+        .header_logo{
+            img{
+                filter: invert(1);
+            }
+        }
+        .nav_list {
+            .nav_link{
+                color: $tv_black;
+                &::before{
+                    background-color: $tv_black;
+                }
+            }
+        }
+        .header_cta {
+            .cta_btn-navbar_white{
+                color: #000;
+                border: 1px solid $tv_black;
+                background: linear-gradient(0deg, rgba(255, 255, 255, 0.7) 0%, #FFF 100%);
+                box-shadow: 0px 15px 30px 0px rgba(255, 255, 255, 0.15);
+                &:hover{
+                    color: $tv_white;
+                    background: var(--Gradient, linear-gradient(0deg, #393939 0%, #000 100%));
+                    box-shadow: 0px 15px 30px 0px rgba(0, 0, 0, 0.15);
+                    border: 1px solid transparent;
+                }
+            }
+        }
+        .hamburger{
+            span{
+                background-color: $tv_black;
+            }
+        }
+    }
+}
+
+// section home start
+.home{
+    background-color: #0a024f;
+    background-image: url(assets/images/home-banner.jpg);
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    height: 80vh;
+    position: relative;
+    padding-top: 108px;
+    min-height: 500px;
+    @include min992{
+        padding-top: 114px;
+        height: 85vh;
+        min-height: 540px;
+    }
+    @include min1200{
+        height: 100vh;
+        min-height: 630px;
+    }
+    .container{
+        height: 100%;
+        .home_banner{
+            height: 100%;
+            margin: 0 auto;
+            text-align: center;
+            padding: 20px 0;
+            .heading_title{
+                max-width: 880px;
+                color: $tv_white;
+            }
+            .banner_text{
+                max-width: 640px;
+            }
+        }
+    }
+}
+// section home end
+
+// section about us start
+.about{
+    max-width: 1304px;
+    margin-right: auto;
+    margin-left: auto;
+    .left_section{
+        @include min768{
+            max-width: 500px;
+        }
+    }
+}
+// section about us end
+
+// section digital future start 
+.future{
+    margin-bottom: 10px;
+    @include min768{
+        margin-bottom: 20px;
+    }
+    @include min992{
+        margin-bottom: 30px;
+    }
+    @include min1200{
+        margin-bottom: 50px;
+    }
+    .sub_heading_title{
+        margin-bottom: 40px;
+    }
+}
+.card_layout{
+    .box{
+        margin-bottom: 30px;
+    }
+    .inner_box{
+        position: relative;
+        background-color: $tv_light_bg;
+        padding: 30px;
+        height: 100%;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        box-shadow: 0 0 0 rgba(0, 0, 0, 0);
+        border-radius: 20px;
+        &:hover{
+            transform: translateY(-10px); 
+            box-shadow: 0 10px 0 rgba(0, 0, 0, 1);
+            .more_link{
+                transform: translateX(5px);
+                font-weight: 600;
+                color: $tv_black;
+            }
+            i{
+                font-weight: 600;
+            }
+        }
+        .child_heading{
+            margin-bottom: 20px;
+            @include min576{
+                min-height: 52px;
+            }
+            @include min768{
+                margin-bottom: 30px;
+                min-height: 54px;
+            }
+            @include min992{
+                min-height: 56px;
+            }
+        }
+        .text{
+            margin-bottom: 30px;
+        }
+        .digital_image_box{
+            width: 80px;
+            height: 80px;
+            background-color: $tv_white;
+            border-radius: 10px;
+            box-shadow: 0px 6px 30px 0px rgba(71, 84, 103, 0.08);
+            padding: 5px;
+            margin-bottom: 20px;
+            img{
+                height: 44px;
+            }
+        }
+        .more_link{
+            font-size: 16px;
+            line-height: 20px;
+            font-weight: 500;
+            margin-top: auto;
+        }
+    }
+}
+// section digital future end
+// section features start
+.features{
+    background-image: url(assets/images/top-tech-banner.jpg);
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-color: $tv_black;
+    min-height: 530px;
+    position: relative;
+    z-index: 0;
+    padding-bottom: 16px;
+    @include min768{
+        padding-bottom: 26px;
+    }
+    @include min992{
+        padding-bottom: 36px;
+    }
+    @include min1200{
+        padding-bottom: 56px;
+    }
+    &::before{
+        content: '';
+        position: absolute;
+        background-color: rgba(0, 0, 0, 0.5);
+        width: 100%;
+        height: 100%;
+        top: 0;
+        left: 0;
+        z-index: -1;
+    }
+    .sub_heading{
+        margin-bottom: 40px;
+        color: $tv_white;
+    }
+}
+.features_layout{
+    .boxes{
+        max-width: 100%;
+        flex: 0 0 100%;
+        @include min576{
+            max-width: 50%;
+            flex: 0 0 50%;
+        }
+        @include min768{
+            max-width: 33.33%;
+            flex: 0 0 33.33%;
+        }
+        @include min1200{
+            max-width: 20%;
+            flex: 0 0 20%;
+        }
+    }
+    .inner_box{
+        padding: 30px 20px;
+        border: 1px solid rgba(255, 255, 255, 0.149);
+        border-radius: 20px;
+        position: relative;
+        height: 100%;
+        transition: all .3s ease-in;
+        @include min1400{
+            padding: 30px;
+        }
+        &:hover{
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            background: rgba(255, 255, 255, 0.10);
+            backdrop-filter: blur(3px);
+        }
+        .feature_image_box {
+            width: 80px;
+            height: 80px;
+            background-color: #333;
+            border-radius: 10px;
+            padding: 5px;
+            margin-bottom: 20px;
+            border: 2px solid rgba(68, 67, 67, 0.839);
+            img{
+                width: 67px;
+            }
+        }
+        .child_heading{
+            color: $tv_white;
+            margin-bottom: 10px;
+        }
+        .text{
+            color: rgba(255, 255, 255, 0.70);
+        }
+    }
+}
+// section features end
+// section contact banner start
+.contact{
+    background: linear-gradient(0deg, rgba(237, 237, 237, 0.00) 0%, rgba(237, 237, 237, 0.50) 100%);
+    background-color: #f9f9f9;
+    padding-bottom: 16px;
+    @include min768{
+        padding-bottom: 26px;
+    }
+    @include min992{
+        padding-bottom: 36px;
+    }
+    @include min1200{
+        padding-bottom: 56px;
+    }
+    &_banner{
+        max-width: 1170px;
+        margin: 0 auto;
+    }
+    .banner_title{
+        @media (max-width: 767px){
+            max-width: 100%;
+            flex: 0 0 100%;
+        }
+        .sub-heading{
+            margin-bottom: 10px;
+        }
+    }
+}
+// section contact banner end
+
+// section testimonial start
+.testimonial{
+    @media (max-width:767px){
+        text-align: center;
+    }
+    .container{
+        max-width: 1308px;
+    }
+    .sub_heading{
+        margin-bottom: 40px;
+    }
+    &_section{
+        position: relative;
+    }
+    &_wrapper{
+        max-width: 1100px;
+        margin: 0 auto;
+
+        opacity: 0;
+        overflow: hidden;
+        height: 320px;
+        &.slick-slider{
+            opacity: 0;
+            &.slick-initialized{
+                opacity: 1;
+                overflow: unset;
+                height: auto;
+            }
+        }
+        .slick-list{
+            @media (max-width: 767px){
+                padding: 0 !important;
+            }
+        }
+    }
+    .slick_box{
+        border-radius: 30px;
+        width: 80%;
+        background: $tv_grey_bg;
+        backdrop-filter: blur(5px);
+        padding: 25px;
+        transition: transform 0.5s ease, opacity 0.5s ease;
+        @include min768{
+            padding: 40px;
+        }
+        @include min992(){
+            padding: 50px;
+        }
+        .child_sub_text{
+            font-weight: 400;
+            font-size: 16px;
+            line-height: 24px;
+            color: $tv_grey;
+            @include min768{
+                font-size: 18px;
+                line-height: 24px;
+            }
+            @include min992{
+                font-size: 20px;
+                line-height: 26px;
+            }
+            @include min1200{
+                font-size: 22px;
+                line-height: 28px;
+            }
+        }
+        .child_sub_heading{
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+    }
+      
+    .slick-slide {
+        opacity: 0.5;
+    }
+      
+    .slick-center {
+        opacity: 1;
+    }
+    .slick-slide {
+        transform: scale(0.85); 
+        opacity: 0;
+        transition: transform 0.5s ease, opacity 0.5s ease;
+    }
+    .slick-center {
+        transform: scale(1); 
+        opacity: 1;
+    }
+
+    // buttons 
+    .slick-prev, .slick-next {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        font-size: 24px;
+        color: $tv_white;
+        background-color:$tv_black;
+        border-radius: 50%;
+        width: 40px;
+        height: 40px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        z-index: 1;
+        transition: background-color 0.3s ease;
+        cursor: pointer;
+        @media (max-width: 767px){
+            position: relative;
+            top: auto;
+            transform: unset;
+            margin-top: 20px;
+            display: inline-flex;
+        }
+        &::before{
+            content: '';
+            position: absolute;
+            background-image: url(assets/images/chevron-side-white.svg);
+            background-position: center center;
+            background-repeat: no-repeat;
+            background-size: 24px 24px;
+            width: 24px;
+            height: 24px;
+        }
+        &:hover{
+            &::before{
+                background-image: url(assets/images/chevron-side-grey.svg);
+            }
+        }
+    }
+    .slick-prev {
+        left: 0;
+        @media (max-width: 767px){
+            left: auto;
+            right: auto;
+            margin-right: 4px;
+        }
+        &::before{
+            transform: rotate(180deg);
+        }
+    }
+    .slick-next {
+        right: 0;
+        @media (max-width: 767px){
+            right: auto;
+            margin-left: 4px;
+        }
+    }
+    .slick-prev.disabled, .slick-next.disabled {
+        background-color: $tv_grey_bg;
+        cursor: not-allowed;
+        &::before{
+            background-image: url(assets/images/chevron-side-grey.svg);
+        }
+    }
+    .slick-prev:hover, .slick-next:hover {
+        background-color: $tv_grey_bg;
+    }
+}
+// section testimonial end
+
+// section logo slider start
+.logos{
+    .container{
+        max-width: 1190px;
+    }
+    img.slick-slide{
+        height: 48px;
+        display: block;
+        margin: 0 auto;
+        padding: 0 10px;
+        filter: opacity(0.4);
+        transition: all 0.5s ease; 
+        &:hover{
+            transition: all .3s ease-in;
+            transform: scale(1.05);
+        }
+    }
+    img.slick-center {
+        @include min768{
+            filter: opacity(1); 
+            transition: filter 0.5s ease;
+        }
+    }
+    img.slick-current{
+        @media (max-width: 767px){
+            filter: opacity(1);
+            transition: filter 0.5s ease;
+        }
+    }
+    .slick-slide {
+        text-align: center;
+    }
+    &_slider{
+        opacity: 0;
+        overflow: hidden;
+        height: 40px;
+        &.slick-slider{
+            opacity: 0;
+            &.slick-initialized{
+                opacity: 1;
+                overflow: unset;
+                height: auto;
+            }
+        }
+    }
+}
+
+// section newsletter start
+.newsletter{
+    background-image: url(assets/images/newsletter-banner.jpg);
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-color: $tv_black;
+    padding-bottom: 16px;
+    min-height: 200px;
+    @include min768{
+        padding-bottom: 26px;
+        min-height: 250px;
+    }
+    @include min992{
+        padding-bottom: 36px;
+        min-height: 284px;
+    }
+    @include min1200{
+        padding-bottom: 56px;
+        min-height: 324px;
+    }
+    .sub_heading{
+        color: $tv_white;
+        margin-bottom: 10px;
+    }
+    .text{
+        color: $tv_white;
+        margin-bottom: 30px;
+    }
+    .newsletter_input{
+        input{
+            color: $tv_white;
+            margin: 0 10px;
+            min-width: auto;
+            @include min576{
+                min-width: 350px;
+            }
+        }
+    }
+}
+// section newsletter end
+
+// section secondary banner start
+.secondary_banner{
+    background-position: right center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-color: $tv_black;
+    min-height: 450px;
+    height: 450px;
+    position: relative;
+    @media (max-width: 1199px){
+        z-index: 0;
+        &::before{
+            content: '';
+            position: absolute;
+            background-color: rgba(0, 0, 0, 0.5);
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+        }
+    }
+    @include min768{
+        min-height: 480px;
+        height: 480px;
+    }
+    @include min1200{
+        min-height: 511px;
+        height: 511px;
+    }
+    &_wrapper{
+        height: 100%;
+        max-width: 492px;
+    }
+    .container{
+        height: 100%;
+    }
+}
+.aboutus_page_banner{
+    background-image: url(assets/images/about-us-banner.jpg);
+}
+.service_page_banner{
+    background-image: url(assets/images/services-banner.jpg);
+}
+// section secondary banner end
+
+// section our story section start
+.our_story{
+    margin-bottom: 40px;
+    @include min992{
+        margin-bottom: 50px;
+    }
+    @include min1400{
+        margin-bottom: 80px;
+    }
+    .container{
+        max-width: 1360px;
+    }
+    .story_desc{
+        max-width: 614px;
+    }
+}
+// section our story section end
+
+// our values section start
+.our_values{
+    position: relative;
+    background-image: url(assets/images/our-values-banner.jpg);
+    background-color: $tv_black;
+    &::before{
+        background-color: rgba(0, 0, 0, 0.85);
+    }
+    .rotating_star{
+        position: absolute;
+        top: -112px;
+        right: 25px;
+        height: 80px;
+        width: 80px;
+        animation: rotation 2s;
+        animation-duration: 7s;
+        animation-timing-function: linear;
+        animation-iteration-count: infinite;
+        @include min768{
+            top: -100px;
+            left: 22px;
+            right: auto;
+        }
+        @include min992{
+            top: -120px;
+            height: 90px;
+            width: 90px;
+        }
+        @include min1200{
+            top: -170px;
+            left: 35px;
+            height: 90px;
+            width: 90px;
+        }
+        @media (min-width: 1600px){
+            top: -200px;
+            left: 75px;
+        }
+        img{
+            height: 80px;
+            @include min992{
+                height: 90px;
+            }
+            @include min1200{
+                height: 90px;
+            }
+        }
+    }
+    .container{
+        max-width: 1260px;
+    }
+    .sub_heading{
+        margin-bottom: 25px;
+    }
+    .text{
+        max-width: 600px;
+        margin: 0 auto;
+        color: $tv_white;
+    }
+    .boxes{
+        max-width: 100%;
+        flex: 0 0 100%;
+        @include min768{
+            max-width: 50%;
+            flex: 0 0 50%;
+        }
+    }
+    .feature_image_box{
+        img{
+            margin-top: 18px;
+        }
+    }
+}
+@keyframes rotation {
+    from {
+      transform: rotate(0deg);
+    }
+    to {
+      transform: rotate(360deg);
+    }
+  }
+// our values section end
+
+// teams section start
+.teams{
+    .container{
+        max-width: 1640px;
+    }
+    .sub_heading{
+        margin-bottom: 25px;
+    }
+    p.text{
+        max-width: 600px;
+        margin: 0 auto;
+    }
+    span.text{
+        font-size: 16px;
+        line-height: 24px;
+    }
+    .slick-list{
+        margin: 0 -10px;
+    }
+    .slick_box{
+        width: 100%;
+        background-color: transparent;
+        border-radius: 0;
+        padding: 0;
+    }
+    .slick-slide{
+        opacity: 1;
+        transform: scale(1);
+        margin: 0 10px;
+        img{
+            width: 100%;
+        }
+    }
+    .testimonial_wrapper{
+        max-width: 90%;
+        opacity: 0;
+        overflow: hidden;
+        height: 400px;
+        &.slick-slider{
+            opacity: 0;
+            &.slick-initialized{
+                opacity: 1;
+                overflow: unset;
+                height: auto;
+            }
+        }
+    }
+}
+// teams section end
+
+// ui ux design excerpt section start
+.design_excerpt{
+    .container{
+        max-width: 1122px;
+    }
+    .text{
+        font-size: 16px;
+        line-height: 24px;
+        max-width: 868px;
+        margin: 0 auto;
+        @include min768{
+            font-size: 18px;
+            line-height: 26px;
+        }
+        @include min992{
+            font-size: 20px;
+            line-height: 28px;
+        }
+        @include min1400{
+            font-size: 22px;
+            line-height: 30px;
+        }
+    }
+}
+// ui ux design excerpt section end
+
+// key elements section start
+.key_elements{
+    margin-bottom: 30px;
+    @include min768{
+        margin-bottom: 50px;
+    }
+    @include min992{
+        margin-bottom: 60px;
+    }
+    @include min1200{
+        margin-bottom: 70px;
+    }
+    .elements_boxes{
+        margin: 0 -10px;
+        .box{
+            max-width: 100%;
+            flex: 0 0 100%;
+            padding: 0 10px;
+            margin-bottom: 20px;
+            align-self: stretch;
+            @include min576{
+                max-width: 50%;
+                flex: 0 0 50%;
+            }
+            @include min992{
+                max-width: 33.33%;
+                flex: 0 0 33.33%;
+            }
+            @include min1200{
+                max-width: 25%;
+                flex: 0 0 25%;
+            }
+            @include min1400{
+                max-width: 20%;
+                flex: 0 0 20%;
+            }
+            .inner_box{
+                background-color: $tv_grey_bg;
+                border-radius: 20px;
+                padding: 50px 25px;
+                text-align: center;
+                height: 100%;
+                .star_div{
+                    background-color: $tv_white;
+                    border-radius: 10px;
+                    width: 80px;
+                    height: 80px;
+                    box-shadow: 0px 6px 30px 0px rgba(71, 84, 103, 0.078);
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    margin: 0 auto 30px auto;
+                    .star_image{
+                        height: 28px;
+                    }
+                }
+            }
+        }
+    }
+}
+// key elements section end
+
+// solution section start
+.solution{
+    margin-bottom: 0;
+    @include min768{
+        margin-bottom: 20px;
+    }
+    @include min992{
+        margin-bottom: 40px;
+    }
+    @include min1200{
+        margin-bottom: 50px;
+    }
+    .container{
+        max-width: 1180px;
+    }
+    .text{
+        font-size: 16px;
+        line-height: 24px;
+        max-width: 868px;
+        margin: 0 auto;
+        @include min768{
+            font-size: 18px;
+            line-height: 26px;
+        }
+        @include min992{
+            font-size: 20px;
+            line-height: 28px;
+        }
+        @include min1400{
+            font-size: 22px;
+            line-height: 30px;
+        }
+    }
+    .provide_solutions{
+        .list{
+            .items{
+                .text{
+                    color: $tv_black;
+                }
+                img{
+                    transition: all .3s ease-in;
+                }
+                &_box{
+                    padding: 20px 0;
+                    margin-bottom: 30px;
+                    border-bottom: 1px solid $tv_black;
+                    transition: all .3s ease-in;
+                    &:hover{
+                        background-color: $tv_light_bg;
+                        img{
+                            transform: translateX(5px);
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+.tools{
+    background: linear-gradient(180deg, rgba(237, 237, 237, 0) 0%, rgba(237, 237, 237, 0.5) 100%);
+    padding-bottom: 16px;
+    @include min768{
+        padding-bottom: 26px;
+    }
+    @include min992{
+        padding-bottom: 36px;
+    }
+    @include min1200{
+        padding-bottom: 56px;
+    }
+    &_items{
+        padding: 0 20px;
+        flex-grow: 1;
+        @include min768{
+            padding: 0 30px;
+            flex-grow: unset;
+        }
+        @include min992{
+            padding: 0 40px;
+        }
+        @include min1200{
+            padding: 0 50px;
+        }
+    }
+}
+// solution section end
+
+// streamlined section start
+.streamlined{
+    .inner_box{
+        transition: all .3s ease-in;
+        .category_box{
+            padding: 0 20px 30px 0;
+            margin-bottom: 30px;
+            border-bottom: 2px dashed rgba(71, 84, 103, 0.2);
+            position: relative;
+            transition: all .3s ease-in;
+            &::before{
+                content: "";
+                position: absolute;
+                bottom: -2px;
+                left: 0;
+                width: 0; 
+                height: 2px;
+                background-color: $tv_black;
+                transition: width 0.5s ease;
+            }
+            &::after{
+                content: "";
+                position: absolute;
+                width: 10px;
+                height: 10px;
+                bottom: -5px;
+                left: 0;
+                border-radius: 50px;
+                opacity: 0;
+                visibility: hidden;
+                background-color: $tv_black;
+                transition: opacity 0.5s ease;
+            }
+            @include min992{
+                padding: 0 33px 45px 0;
+            }
+        }
+        .numbering_box{
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background-color: rgba(71, 84, 103, 0.2);
+            padding: 10px;
+            color: $tv_white;
+            transition: all .3s ease-in;
+            @include min992{
+                width: 80px;
+                height: 80px;
+            }
+        }
+        .streamlined_content{
+            padding-right: 20px;
+            @include min992{
+                padding-right: 33px;
+            }
+            .child_sub_heading{
+                font-weight: 600;
+                font-size: 20px;
+                line-height: 26px;
+                @include min768{
+                    font-size: 22px;
+                    line-height: 28px;
+                }
+                @include min992{
+                    font-size: 24px;
+                    line-height: 32px;
+                }
+                @include min1400{
+                    font-size: 26px;
+                    line-height: 34px;
+                }
+            }
+        }
+        &:last-child{
+            .category_box{
+                padding-right: 0;
+            }
+            .streamlined_content{
+                padding-right: 0;
+            }
+        }
+        &:hover{
+            transform: scale(1.01);
+            .category_box{
+                &::before{
+                    width: 100%;
+                }
+                &::after{
+                    opacity: 1;
+                    visibility: visible;
+                }
+                .numbering_box{
+                    background-color: $tv_black;
+                }
+            }
+        }
+    }
+}
+// streamlined section end
+
+// footer design start
+.footer{
+    &_wrapper{
+        padding-bottom: 16px;
+        @include min768{
+            padding-bottom: 26px;
+        }
+        @include min992{
+            padding-bottom: 36px;
+        }
+        @include min1200{
+            padding-bottom: 56px;
+        }
+    }
+    &_title{
+        font-weight: 500;
+        font-size: 20px;
+        line-height: 20px;
+        font-family: $primary-font;
+        position: relative;
+        padding-left: 10px;
+        &::before{
+            content: '';
+            position: absolute;
+            background-color: $tv_black;
+            width: 3px;
+            height: 20px;
+            left: 0;
+            top: 0;
+        }
+    }
+    &_links{
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 24px;
+        color: $tv_grey;
+        position: relative;
+        word-break: break-word;
+        &:hover{
+            color: $tv_black;
+            transform: translateX(10px);
+        }
+    }
+    &_icons{
+        width: 42px;
+        height: 42px;
+        min-width: 42px;
+        min-height: 42px;
+        border: 1px solid $tv_grey;
+        padding: 9px;
+        border-radius: 16px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: all .3s ease-in;
+        background-position: center center;
+        background-repeat: no-repeat;
+        background-size: 18px 22px;
+        &:hover{
+            background-color: $tv_black;
+            transition: all .3s ease-in;
+        }
+        &-location{
+            background-image: url(assets/images/location.svg); 
+            &:hover{
+                background-image: url(assets/images/location-white.svg); 
+            }
+        }
+        &-calling{
+            background-image: url(assets/images/Calling.svg); 
+            &:hover{
+                background-image: url(assets/images/Calling-white.svg); 
+            }
+        }
+        &-message{
+            background-image: url(assets/images/Message.svg); 
+            &:hover{
+                background-image: url(assets/images/Message-white.svg); 
+            }
+        }
+        &-clock{
+            background-image: url(assets/images/clock.svg); 
+            &:hover{
+                background-image: url(assets/images/clock-white.svg); 
+            }
+        }
+        &-facebook{
+            background-image: url(assets/images/facebook.svg); 
+            &:hover{
+                background-image: url(assets/images/facebook-white.svg); 
+            }
+        }
+        &-linkedin{
+            background-image: url(assets/images/linkedIn.svg); 
+            &:hover{
+                background-image: url(assets/images/linkedIn-white.svg); 
+            }
+        }
+        &-twitter{
+            background-image: url(assets/images/twitter.svg); 
+            &:hover{
+                background-image: url(assets/images/twitter-white.svg); 
+            }
+        }
+        &-youtube{
+            background-image: url(assets/images/youtube.svg); 
+            &:hover{
+                background-image: url(assets/images/youtube-white.svg); 
+            }
+        }
+    }
+    &_text{
+        color: $tv_grey;
+        font-size: 16px;
+        line-height: 24px;
+        max-width: 200px;
+        word-break: break-word;
+    }
+    &_social-text{
+        max-width: unset;
+    }
+    &_bottom{
+        border-top: 1px solid rgba(71, 84, 103, 0.102);
+        .text{
+            font-size: 16px;
+            line-height: 24px;
+        }
+    }
+    .social_items{
+        + .social_items{
+            padding-left: 20px;
+            @include min768{
+                padding-left: 40px;
+            }
+            @include min992{
+                padding-left: 60px;
+            }
+            @include min1200{
+                padding-left: 80px;
+            }
+        }
+    }
+    .social_list{
+        justify-content: center;
+        @include min768{
+            justify-content: end;
+        }
+    }
+}
+// footer design end
